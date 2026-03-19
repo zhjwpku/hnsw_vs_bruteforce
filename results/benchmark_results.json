@@ -1,0 +1,194 @@
+[
+  {
+    "n_vectors": 1000,
+    "dimension": 128,
+    "index_type": "bruteforce",
+    "add_time_ms": 0.23,
+    "search_time_ms": 24.30,
+    "search_per_query_us": 24.30
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 128,
+    "index_type": "hnsw",
+    "add_time_ms": 62.24,
+    "search_time_ms": 27.44,
+    "search_per_query_us": 27.44
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 256,
+    "index_type": "bruteforce",
+    "add_time_ms": 0.13,
+    "search_time_ms": 30.46,
+    "search_per_query_us": 30.46
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 256,
+    "index_type": "hnsw",
+    "add_time_ms": 125.34,
+    "search_time_ms": 40.51,
+    "search_per_query_us": 40.51
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 512,
+    "index_type": "bruteforce",
+    "add_time_ms": 0.41,
+    "search_time_ms": 45.20,
+    "search_per_query_us": 45.20
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 512,
+    "index_type": "hnsw",
+    "add_time_ms": 292.81,
+    "search_time_ms": 66.47,
+    "search_per_query_us": 66.47
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 1024,
+    "index_type": "bruteforce",
+    "add_time_ms": 0.93,
+    "search_time_ms": 74.12,
+    "search_per_query_us": 74.12
+  },
+  {
+    "n_vectors": 1000,
+    "dimension": 1024,
+    "index_type": "hnsw",
+    "add_time_ms": 1686.16,
+    "search_time_ms": 116.76,
+    "search_per_query_us": 116.76
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 128,
+    "index_type": "bruteforce",
+    "add_time_ms": 0.87,
+    "search_time_ms": 235.46,
+    "search_per_query_us": 235.46
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 128,
+    "index_type": "hnsw",
+    "add_time_ms": 4847.70,
+    "search_time_ms": 39.21,
+    "search_per_query_us": 39.21
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 256,
+    "index_type": "bruteforce",
+    "add_time_ms": 2.06,
+    "search_time_ms": 303.30,
+    "search_per_query_us": 303.30
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 256,
+    "index_type": "hnsw",
+    "add_time_ms": 11534.75,
+    "search_time_ms": 61.87,
+    "search_per_query_us": 61.87
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 512,
+    "index_type": "bruteforce",
+    "add_time_ms": 4.65,
+    "search_time_ms": 437.69,
+    "search_per_query_us": 437.69
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 512,
+    "index_type": "hnsw",
+    "add_time_ms": 24601.16,
+    "search_time_ms": 110.55,
+    "search_per_query_us": 110.55
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 1024,
+    "index_type": "bruteforce",
+    "add_time_ms": 8.62,
+    "search_time_ms": 711.40,
+    "search_per_query_us": 711.40
+  },
+  {
+    "n_vectors": 10000,
+    "dimension": 1024,
+    "index_type": "hnsw",
+    "add_time_ms": 55209.37,
+    "search_time_ms": 201.46,
+    "search_per_query_us": 201.46
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 128,
+    "index_type": "bruteforce",
+    "add_time_ms": 6.07,
+    "search_time_ms": 1151.66,
+    "search_per_query_us": 1151.66
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 128,
+    "index_type": "hnsw",
+    "add_time_ms": 45314.35,
+    "search_time_ms": 44.05,
+    "search_per_query_us": 44.05
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 256,
+    "index_type": "bruteforce",
+    "add_time_ms": 10.45,
+    "search_time_ms": 1480.06,
+    "search_per_query_us": 1480.06
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 256,
+    "index_type": "hnsw",
+    "add_time_ms": 103518.58,
+    "search_time_ms": 70.74,
+    "search_per_query_us": 70.74
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 512,
+    "index_type": "bruteforce",
+    "add_time_ms": 20.85,
+    "search_time_ms": 2123.85,
+    "search_per_query_us": 2123.85
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 512,
+    "index_type": "hnsw",
+    "add_time_ms": 221217.59,
+    "search_time_ms": 121.02,
+    "search_per_query_us": 121.02
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 1024,
+    "index_type": "bruteforce",
+    "add_time_ms": 40.44,
+    "search_time_ms": 3410.99,
+    "search_per_query_us": 3410.99
+  },
+  {
+    "n_vectors": 50000,
+    "dimension": 1024,
+    "index_type": "hnsw",
+    "add_time_ms": 460792.99,
+    "search_time_ms": 230.23,
+    "search_per_query_us": 230.23
+  }
+]
